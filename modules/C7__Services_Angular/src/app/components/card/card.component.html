@@ -1,0 +1,13 @@
+<div class="card__container">
+  <input type="text" (input)="getPokemon($any($event.target).value)" />
+
+  <div class="card__title">
+    <h3>{{ pokemon.name | titlecase }}</h3>
+  </div>
+  <div class="card__image"><img [src]="pokemon.sprites.front_default" alt="pokemon__photo" /></div>
+  <div class="card__stats">
+    @for (t of pokemon.types; track t) {
+      <span class="card__stats__type">{{ t.type.name | transformador:'Lucas':'111' }}</span>
+    }
+  </div>
+</div>

@@ -1,0 +1,38 @@
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
+<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
+<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
+<!-- * * * * * * * to get started with your project! * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+
+<main class="main">
+  <div class="content">
+    <h1>Olá, {{ name }}</h1>
+    <p [innerHTML]="message"></p>
+    <hr />
+    <menu-component></menu-component>
+
+    <br />
+
+    <!--Data Binding = Associação de Dados-->
+    <!--Interpolação-->
+    <my-button label="Texto"></my-button><!--Notação que entende como podendo ser texto, ou propriedade se entre "{{}}" -->
+    <my-button label="{{ buttonLabel }}"></my-button>
+    <!--Property Binding-->
+    <my-button [label]="buttonLabel"></my-button><!--Notação que entende como sendo uma propriedade -->
+    <my-button [label]="'Texto Simples'"></my-button>
+
+    <!--Two Way Data Binding-->
+    <app-entry-data></app-entry-data>
+  </div>
+</main>
+
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * * -->
+<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
